@@ -1,1 +1,254 @@
-{"actions":{"assign-agent":"Assign to an agent","discount-email":"Send discount email","feedback-request":"Request feedback","notify-supplier":"Notify supplier","refund-confirmation":"Send refund confirmation","restock-alert":"Send restock alert","send-invoice":"Send invoice","shipping-label":"Create shipping label","thank-you-reply":"Post thank-you reply","welcome-email":"Send welcome email"},"app":{"name":"FlowDesk","tagline":"Automations that run themselves."},"automation":{"enabled":"On","lastRun":"Last run","never":"Never run","paused":"Paused","runNow":"Run now","runs":"runs","successRate":"success"},"common":{"never":"Never"},"conditions":{"always":"Always","first-time-customer":"First-time customer","order-over-50":"Order total over $50","rating-4-plus":"Review rated 4 stars or more","stock-below-5":"Stock below 5 units","vip-customer":"VIP customer"},"create":{"actionLabel":"Action","conditionLabel":"Condition","created":"Automation created and ready to run.","nameLabel":"Automation name","namePlaceholder":"e.g. New order → send packing slip","submit":"Create automation","title":"Create automation","triggerLabel":"Trigger"},"detail":{"action":"Action","condition":"Condition","flow":"Flow","noRuns":"No runs recorded yet for this automation.","recentRuns":"Recent runs","selectPrompt":"Select an automation to see its flow.","trigger":"Trigger"},"footer":{"demo":"Demo data — automations, runs and log entries are sample content stored only in your browser.","madeWith":"FlowDesk · Automation Dashboard"},"header":{"subtitle":"Your workflows, running around the clock.","title":"Automation Dashboard"},"list":{"active":"Active","all":"All","emptyBody":"Try a different search or filter.","emptyTitle":"No automations match","of":"of","paused":"Paused","searchPlaceholder":"Search automations…","showing":"Showing","title":"Automations"},"log":{"clear":"Clear log","empty":"No activity yet. Run an automation to see it here.","failed":"Failed","paused":"paused","resumed":"resumed","run":"ran","success":"Success","title":"Activity log"},"names":{"a1":"Order paid → send invoice","a2":"New subscriber → welcome email","a3":"Low stock → notify supplier","a4":"New review → thank-you reply","a5":"Abandoned cart → discount email","a6":"VIP ticket → assign agent"},"nav":{"activity":"Activity","automations":"Automations","dashboard":"Dashboard","new":"New automation"},"stats":{"active":"Active automations","activeSub":"of all automations running now","runs":"Total runs","runsSub":"across all automations","successRate":"Success rate","successRateSub":"successful runs overall","today":"Runs in 24h","todaySub":"from the activity log"},"triggers":{"abandoned-cart":"Cart abandoned","back-in-stock":"Product back in stock","delivery-completed":"Delivery completed","low-stock":"Low stock","new-order":"New order placed","new-review":"New review posted","new-subscriber":"New subscriber","order-paid":"Order paid","refund-requested":"Refund requested","support-ticket":"Support ticket opened"}}
+{
+  "nav": {
+    "product": "Runs",
+    "features": "What's inside",
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "cta": "See a run log",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "العربية"
+  },
+  "hero": {
+    "eyebrow": "Automation operations",
+    "title": "Every automation, and what it did last night",
+    "subtitle": "Loopwork runs the scripts your team depends on, then shows one line per run: what fired, what failed, what retried, and the exact step that broke. No more asking who owns the cron job.",
+    "proof": "18 workflows · 2,412 runs last night · 3 failures",
+    "trust": "Runs 240,000 jobs a month",
+    "photoAlt": "A team reviewing a workflow on a whiteboard",
+    "caption": "Runs, last 24 hours"
+  },
+  "panel": {
+    "label": "Last night",
+    "note": "Every run keeps its input, output and the step that failed.",
+    "items": [
+      {
+        "name": "Nightly invoice sync",
+        "meta": "412 invoices · 03:00 · owner: finance",
+        "value": "Passed"
+      },
+      {
+        "name": "CRM dedupe",
+        "meta": "1,208 records · 03:20 · owner: sales ops",
+        "value": "2 failed"
+      },
+      {
+        "name": "Stock reorder alerts",
+        "meta": "86 SKUs · 04:00 · owner: ops",
+        "value": "Passed"
+      },
+      {
+        "name": "Weekly digest email",
+        "meta": "1,940 recipients · 06:00 · owner: growth",
+        "value": "Retried"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "240,000",
+        "label": "jobs a month on the shared runner"
+      },
+      {
+        "value": "1 line",
+        "label": "per run, with the failing step named"
+      },
+      {
+        "value": "38 s",
+        "label": "median time to notice a failure"
+      },
+      {
+        "value": "18",
+        "label": "workflows in a typical team"
+      }
+    ],
+    "note": "Failures page the owner, not the whole channel."
+  },
+  "problem": {
+    "eyebrow": "Why Loopwork",
+    "title": "The cron job nobody owns",
+    "text": "A script on a server, a webhook that fails silently at 3am, and a spreadsheet someone updates by hand when they remember. When it breaks, the first sign is a customer.",
+    "items": [
+      {
+        "title": "An owner on every job",
+        "text": "Each workflow names a person. Failures go to that person, with the failing step and the input that caused it."
+      },
+      {
+        "title": "Retries that are visible",
+        "text": "A retry is logged as a retry, with the attempt number, so you see a flaky job before it becomes an outage."
+      },
+      {
+        "title": "Inputs and outputs kept",
+        "text": "The payload that went in and the response that came out, kept for 30 days, so debugging does not start from a guess."
+      }
+    ]
+  },
+  "features": {
+    "eyebrow": "What's inside",
+    "title": "What you get per run",
+    "items": [
+      {
+        "title": "Step-level logs",
+        "text": "Which step ran, how long it took, and the exact line that raised the error."
+      },
+      {
+        "title": "Schedules and triggers",
+        "text": "Cron, webhook, queue or manual, all in one list with the next fire time."
+      },
+      {
+        "title": "Alerts by owner",
+        "text": "Email, Slack or SMS to the person who owns the job, with quiet hours."
+      },
+      {
+        "title": "Replay",
+        "text": "Re-run a failed job with the same input after a fix, without writing the same records twice."
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "How it works",
+    "title": "Import, own, alert",
+    "items": [
+      {
+        "title": "Import the jobs",
+        "text": "Point Loopwork at your repo or paste a script. It reads the schedule and the entry point."
+      },
+      {
+        "title": "Name an owner",
+        "text": "Every workflow gets a person and a fallback. Unassigned jobs are flagged on the overview."
+      },
+      {
+        "title": "Watch the first night",
+        "text": "The morning summary lists every run, every retry and every failure, with the step that broke."
+      }
+    ]
+  },
+  "social": {
+    "eyebrow": "Teams",
+    "title": "What operators say",
+    "items": [
+      {
+        "quote": "The invoice sync had been failing every third night for a month. Loopwork named the step in the first summary.",
+        "name": "Hazem Adly",
+        "role": "Finance ops, Nile Retail",
+        "avatar": "avatar-1.jpg"
+      },
+      {
+        "quote": "Naming an owner per job ended the argument about who gets paged at 3am.",
+        "name": "Menna Samir",
+        "role": "Head of ops, Sabaa",
+        "avatar": "avatar-2.jpg"
+      }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Per workflow, not per run",
+    "subtitle": "Unlimited runs on every plan. You pay for the number of workflows you keep running.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "yearlyNote": "Save 20%",
+    "note": "Prices in USD per workspace.",
+    "popular": "Most teams pick this",
+    "tiers": [
+      {
+        "name": "Starter",
+        "desc": "Up to 10 workflows",
+        "priceMonthly": "$39",
+        "priceYearly": "$374",
+        "period": "per workspace",
+        "features": [
+          "Unlimited runs",
+          "Step logs",
+          "Owner alerts",
+          "7-day history"
+        ],
+        "cta": "See a run log"
+      },
+      {
+        "name": "Team",
+        "desc": "Up to 50 workflows",
+        "priceMonthly": "$129",
+        "priceYearly": "$1,238",
+        "period": "per workspace",
+        "features": [
+          "Everything in Starter",
+          "30-day history",
+          "Replay",
+          "Quiet hours"
+        ],
+        "cta": "Start free trial"
+      },
+      {
+        "name": "Platform",
+        "desc": "Unlimited workflows",
+        "priceMonthly": "$340",
+        "priceYearly": "$3,264",
+        "period": "per workspace",
+        "features": [
+          "SSO",
+          "Audit log",
+          "Custom runner",
+          "Named support"
+        ],
+        "cta": "Talk to us"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Before you import",
+    "items": [
+      {
+        "q": "Where do the jobs run?",
+        "a": "On a shared runner by default, or on your own machine with an agent installed. Nothing leaves your network in the second case."
+      },
+      {
+        "q": "What if a job runs long?",
+        "a": "Timeouts are per workflow, and a timed-out run is marked with the step it was in."
+      },
+      {
+        "q": "Can we keep our existing cron?",
+        "a": "Yes. Loopwork can watch an existing scheduler and only collect the logs, without taking over the run."
+      }
+    ]
+  },
+  "final": {
+    "title": "See last night in one page",
+    "text": "Import a workflow and read the morning summary tomorrow.",
+    "cta": "See a run log",
+    "note": "First 10 workflows free · No card",
+    "photoAlt": "A morning summary on a desk"
+  },
+  "form": {
+    "label": "Work email",
+    "placeholder": "you@company.com",
+    "button": "See a run log",
+    "errorRequired": "Enter your work email to see a sample log.",
+    "errorEmail": "That address does not look right. Check it and try again.",
+    "success": "Thanks. The sample run log is on its way.",
+    "privacyNote": "We use your email only to send the sample log."
+  },
+  "footer": {
+    "tagline": "Run your internal automations and see one line per run, with the step that broke.",
+    "product": "Product",
+    "company": "Company",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "rights": "All rights reserved.",
+    "privacyText": "This is a demo privacy notice. Loopwork stores run logs for 30 days and never writes credentials to them.",
+    "termsText": "This is a demo terms notice. Workspaces are billed monthly or yearly and can be cancelled any time."
+  },
+  "cookie": {
+    "text": "We use cookies to keep you signed in and remember your language.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "misc": {
+    "demo": "Sample runs",
+    "backTop": "Back to top"
+  }
+}
